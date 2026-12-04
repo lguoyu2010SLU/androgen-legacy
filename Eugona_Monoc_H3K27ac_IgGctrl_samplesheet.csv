@@ -1,0 +1,8 @@
+group,replicate,fastq_1,fastq_2,control
+
+H3K27ac,1,/home/gling/histone/monocyte/Eugona_CR2_H3K27ac-1_R1_001.fastq.gz,/home/gling/histone/monocyte/Eugona_CR2_H3K27ac-1_R2_001.fastq.gz,IgG
+
+H3K27ac,2,/home/gling/histone/monocyte/Eugona_CR2_H3K27ac-2_R1_001.fastq.gz,/home/gling/histone/monocyte/Eugona_CR2_H3K27ac-2_R2_001.fastq.gz,IgG
+
+IgG,1,/home/gling/histone/monocyte/Monoc_IgG_R1_001.fastq.gz,/home/gling/histone/monocyte/Monoc_IgG_R2_001.fastq.gz,
+

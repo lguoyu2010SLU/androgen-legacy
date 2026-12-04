@@ -1,0 +1,8 @@
+group,replicate,fastq_1,fastq_2,control
+
+H3K4me3,1,/home/gling/histone/CR3v1_H3K4me3/Eugona_PBMC_CR1_85_H3K4me3_1_R1_001.fastq.gz,/home/gling/histone/CR3v1_H3K4me3/Eugona_PBMC_CR1_85_H3K4me3_1_R2_001.fastq.gz,IgG
+
+H3K4me3,2,/home/gling/histone/CR3v1_H3K4me3/Eugona_PBMC_CR1_86_H3K4me3_2_R1_001.fastq.gz,/home/gling/histone/CR3v1_H3K4me3/Eugona_PBMC_CR1_86_H3K4me3_2_R2_001.fastq.gz,IgG
+
+IgG,1,/home/gling/histone/CR3v1_H3K4me3/Eugona_PBMC_CR1_90IgG2_R1_001.fastq.gz,/home/gling/histone/CR3v1_H3K4me3/Eugona_PBMC_CR1_90IgG2_R2_001.fastq.gz,
+

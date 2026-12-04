@@ -1,0 +1,4 @@
+id,group,replicate,control,single_end,fastq_1,fastq_2,is_control
+AR_R1_T1,AR,1,IgG,0,/home/gling/Hypogon_AR1_R1_001.fastq.gz,/home/gling/Hypogon_AR1_R2_001.fastq.gz,0
+AR_R2_T1,AR,2,IgG,0,/home/gling/Hypogon_AR2_R1_001.fastq.gz,/home/gling/Hypogon_AR2_R2_001.fastq.gz,0
+IgG_R1_T1,IgG,1,,0,/home/gling/Hypogon_IgG_R1_001.fastq.gz,/home/gling/Hypogon_IgG_R2_001.fastq.gz,1

@@ -1,0 +1,4 @@
+group,replicate,fastq_1,fastq_2,control
+
+H3K9me3,1,/home/gling/histone/monocyte/Hypogon_Monoc_H3K9me3_R1_001.fastq.gz,/home/gling/histone/monocyte/Hypogon_Monoc_H3K9me3_R2_001.fastq.gz,
+

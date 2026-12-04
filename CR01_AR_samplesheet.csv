@@ -1,0 +1,5 @@
+group,replicate,fastq_1,fastq_2,control
+AR,1,/home/gling/CR01/CR01_AR1_R1_001.fastq.gz,/home/gling/CR01/CR01_AR1_R2_001.fastq.gz,igg_ctrl
+AR,2,/home/gling/CR01/CR01_AR2_R1_001.fastq.gz,/home/gling/CR01/CR01_AR2_R2_001.fastq.gz,igg_ctrl
+igg_ctrl,1,/home/gling/CR01/CR01_IgG1_R1_001.fastq.gz,/home/gling/CR01/CR01_IgG1_R2_001.fastq.gz,
+igg_ctrl,1,/home/gling/CR01/CR01_IgG2_R1_001.fastq.gz,/home/gling/CR01/CR01_IgG2_R2_001.fastq.gz,

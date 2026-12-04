@@ -1,0 +1,4 @@
+group,replicate,fastq_1,fastq_2,control
+AR,1,/home/gling/Eugona_AR1_R1_001.fastq.gz,/home/gling/Eugona_AR1_R2_001.fastq.gz,IgG
+AR,2,/home/gling/Eugona_AR2_R1_001.fastq.gz,/home/gling/Eugona_AR2_R2_001.fastq.gz,IgG
+IgG,1,/home/gling/Eugona_IgG_R1_001.fastq.gz,/home/gling/Eugona_IgG_R2_001.fastq.gz,

@@ -1,0 +1,20 @@
+# No participant data in this repository (consent restricts public release)
+*.fastq.gz
+*.fq.gz
+*.bam
+*.bai
+*.bigWig
+*.bw
+*.h5
+*.rds
+*.RData
+*.mtx.gz
+results/
+derived/
+pub_PDF/
+figures_out/
+supplementary_tables/
+work/
+.nextflow*
+logs/
+__pycache__/

@@ -1,0 +1,6 @@
+group,replicate,fastq_1,fastq_2,control
+
+H3K4me3,1,/home/gling/histone/CR3v1_H3K4me3/HypoPBMC_CR3_H3K4me3_R1_001.fastq.gz,/home/gling/histone/CR3v1_H3K4me3/HypoPBMC_CR3_H3K4me3_R2_001.fastq.gz,IgG
+
+IgG,1,/home/gling/histone/CR3v1_H3K4me3/HypoPBMC_CR3_IgG_R1_001.fastq.gz,/home/gling/histone/CR3v1_H3K4me3/HypoPBMC_CR3_IgG_R2_001.fastq.gz,
+
